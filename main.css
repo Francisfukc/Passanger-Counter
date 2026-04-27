@@ -1,0 +1,29 @@
+
+body{
+    text-align: center;
+    padding-top: 50px;
+   font-size: 30px;
+   background: url(img/steward-offering-drinks-passengers-plane-cartoon_1284-53880.avif);
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   background-size: cover;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   color: rgb(3, 64, 110);
+}
+
+button{
+    border: none;
+    padding: 30px;
+    color: aliceblue;
+    background:rgb(3, 64, 110);
+    border-radius: 12px;
+    font-size: 20px;
+}
+#save-btn{
+background-color: rgb(255, 161, 39);
+
+}
+p{
+    font-size: 40px;
+    font-weight: 600;
+}
